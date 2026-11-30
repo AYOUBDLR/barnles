@@ -6,8 +6,6 @@ export const OFFER_CONFIG = {
   rewardAmount: '$750',
   towardsText: 'Towards Barnes & Noble',
   claimUrl: 'https://linkthem.net/?offer_id=4348&aff_id=144361',
-  sponsoredByNote:
-    'This site is not affiliated with, endorsed by, or sponsored by Barnes & Noble',
 } as const;
 
 const OFFER_STEPS = [
