@@ -19,7 +19,7 @@ export default function App() {
             Barnes &amp; Noble
           </span>
           <span className="text-xs font-medium text-stone-500 whitespace-nowrap">
-            Holiday Reward <span aria-hidden="true">·</span> Instant Email Delivery
+            Promo Code <span aria-hidden="true">·</span> Instant Email Delivery
           </span>
         </div>
       </header>
@@ -36,14 +36,14 @@ export default function App() {
           <div className="mx-auto flex w-full max-w-[448px] flex-col gap-6 lg:col-span-6 lg:max-w-none lg:pt-2">
             <div className="space-y-4 px-1">
               <p className="text-sm font-semibold text-brand-500">
-                Seasonal Reader Reward
+                Seasonal Promo Code
               </p>
               <h2 className="font-serif text-3xl font-bold leading-tight tracking-tight text-stone-900 text-balance sm:text-4xl">
                 Curated stories and holiday gifts, on us.
               </h2>
               <p className="text-[15px] leading-relaxed text-stone-600">
                 Follow the four quick steps to unlock your $750 Barnes &amp; Noble
-                Holiday Reward. Valid toward hardcover bestsellers, Nook eReaders,
+                Promo Code. Valid toward hardcover bestsellers, Nook eReaders,
                 vinyl, and gifts online or in stores nationwide.
               </p>
 
@@ -53,7 +53,7 @@ export default function App() {
                   <p className="font-serif text-2xl font-bold text-brand-500 tabular-nums">
                     $750
                   </p>
-                  <p className="mt-0.5 text-xs text-stone-500">Reward value</p>
+                  <p className="mt-0.5 text-xs text-stone-500">Promo code</p>
                 </div>
                 <div>
                   <p className="font-serif text-2xl font-bold text-stone-900 tabular-nums">

@@ -15,12 +15,12 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'How many offers do I need to complete?',
     answer:
-      'You will need to complete between 3 and 5 sponsored partner offers to qualify for your holiday reward.',
+      'You will need to complete between 3 and 5 sponsored partner offers to qualify for your promo code.',
   },
   {
-    question: 'When will I receive my reward?',
+    question: 'When will I receive my promo code?',
     answer:
-      'Once all required offers are verified as complete, your holiday reward will be delivered to you via email.',
+      'Once all required offers are verified as complete, your promo code will be delivered to you via email.',
   },
 ];
 

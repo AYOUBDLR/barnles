@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" fill="none" role="img" aria-label="Barnes &amp; Noble $750 Holiday Reward Card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" fill="none" role="img" aria-label="Barnes &amp; Noble $750 Promo Card">
   <defs>
     <linearGradient id="cardSurface" x1="20" y1="10" x2="300" y2="176" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#245C42" />
@@ -55,7 +55,7 @@
 
   <!-- Top Left Holiday Tag -->
   <text x="38" y="37" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" letter-spacing="0.2em" fill="#EDD38F">
-    HOLIDAY EDITION
+    HOLIDAY PROMO
   </text>
 
   <!-- Top Right Open Book & Crimson Ribbon Bookmark Emblem -->
@@ -75,7 +75,7 @@
 
   <!-- Subtitle -->
   <text x="160" y="120" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.24em" fill="#DCE8E0">
-    HOLIDAY REWARD
+    PROMO CODE
   </text>
 
   <!-- Bottom Card Detail & Value -->

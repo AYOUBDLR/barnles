@@ -4,7 +4,7 @@ import { ArrowRight, BookOpen, ShieldCheck } from 'lucide-react';
 export const OFFER_CONFIG = {
   logoImage: '/barnes-noble-logo.svg',
   rewardAmount: '$750',
-  towardsText: 'Barnes & Noble Holiday Reward',
+  towardsText: 'Barnes & Noble Promo Code',
   claimUrl: 'https://prizedirect.site/o/2n3ir3',
 } as const;
 
@@ -12,7 +12,7 @@ const OFFER_STEPS = [
   'Click the Button Below',
   'Enter Email and Basic Info',
   'Complete 3-5 Recommended Deals',
-  'Claim Reward in your Email',
+  'Claim Promo Code in your Email',
 ] as const;
 
 export function OfferCard() {
@@ -20,7 +20,7 @@ export function OfferCard() {
 
   return (
     <section
-      aria-label="Barnes & Noble Holiday Reward Offer"
+      aria-label="Barnes & Noble Holiday Promo Offer"
       className="w-full overflow-hidden rounded-3xl border border-stone-200/90 bg-white shadow-[0_24px_60px_-22px_rgba(30,77,56,0.18),0_4px_16px_-4px_rgba(28,25,27,0.06)]"
     >
       {/* Top Literary Forest Accent Band + Card Showcase */}
@@ -29,7 +29,7 @@ export function OfferCard() {
           {!logoError ? (
             <img
               src={OFFER_CONFIG.logoImage}
-              alt="Barnes & Noble Holiday Reward Card"
+              alt="Barnes & Noble Holiday Promo Card"
               referrerPolicy="no-referrer"
               onError={() => setLogoError(true)}
               className="mx-auto h-44 w-auto max-w-full object-contain select-none transition-transform duration-300 hover:scale-[1.02]"
@@ -63,7 +63,7 @@ export function OfferCard() {
             {OFFER_CONFIG.towardsText}
           </h1>
           <p className="mt-1.5 text-xs font-medium text-stone-500">
-            Holiday Digital Reward <span aria-hidden="true">·</span> Delivered via Email
+            Holiday Promo Code <span aria-hidden="true">·</span> Delivered via Email
           </p>
         </div>
 
@@ -92,7 +92,7 @@ export function OfferCard() {
             rel="noopener noreferrer"
             className="group flex h-14 w-full items-center justify-center gap-2.5 rounded-xl bg-brand-500 px-6 text-base font-semibold text-white whitespace-nowrap shadow-[0_12px_28px_-8px_rgba(30,77,56,0.48)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-brand-600 hover:shadow-[0_16px_32px_-8px_rgba(30,77,56,0.55)] active:translate-y-0 active:bg-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
           >
-            <span>Claim Now</span>
+            <span>Start Promotion</span>
             <ArrowRight
               className="h-5 w-5 shrink-0 transition-transform duration-200 group-hover:translate-x-1"
               aria-hidden="true"
