@@ -18,9 +18,6 @@ export default function App() {
           <span className="font-serif text-lg font-bold tracking-tight text-brand-500 whitespace-nowrap">
             Barnes &amp; Noble
           </span>
-          <span className="text-xs font-medium text-stone-500 whitespace-nowrap">
-            Promo Code <span aria-hidden="true">·</span> Instant Email Delivery
-          </span>
         </div>
       </header>
 
