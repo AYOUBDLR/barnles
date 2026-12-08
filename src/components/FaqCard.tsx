@@ -25,7 +25,7 @@ const FAQ_ITEMS: FaqItem[] = [
 ];
 
 export function FaqCard() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const toggleItem = (index: number) => {
     setOpenIndex((current) => (current === index ? null : index));
@@ -34,21 +34,16 @@ export function FaqCard() {
   return (
     <section
       aria-labelledby="faq-heading"
-      className="w-full rounded-3xl border border-stone-200/90 bg-white p-6 shadow-[0_16px_44px_-20px_rgba(30,77,56,0.12)] sm:p-8"
+      className="w-full rounded-3xl bg-white p-6 shadow-[0_14px_40px_-14px_rgba(30,77,56,0.12),0_4px_12px_-4px_rgba(28,25,23,0.05)] ring-1 ring-stone-200/90 sm:p-8"
     >
-      <div className="flex items-baseline justify-between gap-4 border-b border-stone-100 pb-4">
-        <h2
-          id="faq-heading"
-          className="font-serif text-xl font-bold tracking-tight text-stone-900"
-        >
-          Common Questions
-        </h2>
-        <span className="text-xs font-medium text-stone-400">
-          3 answers
-        </span>
-      </div>
+      <h2
+        id="faq-heading"
+        className="font-serif text-xl font-bold tracking-tight text-stone-900"
+      >
+        Common Questions
+      </h2>
 
-      <div className="divide-y divide-stone-100">
+      <div className="mt-3 divide-y divide-stone-100">
         {FAQ_ITEMS.map((item, index) => {
           const isOpen = openIndex === index;
           const panelId = `faq-panel-${index}`;
@@ -62,7 +57,7 @@ export function FaqCard() {
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => toggleItem(index)}
-                className="flex min-h-[52px] w-full items-center justify-between gap-4 py-4 text-left text-[15px] font-semibold text-stone-800 transition-colors hover:text-brand-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-inset rounded-lg"
+                className="flex min-h-[48px] w-full items-center justify-between gap-4 rounded-lg py-3.5 text-left text-[15px] font-medium text-stone-800 transition-colors hover:text-brand-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-inset"
               >
                 <span>{item.question}</span>
                 <ChevronDown

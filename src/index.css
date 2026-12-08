@@ -8,12 +8,11 @@
   --color-brand-100: #DCE8E0;
   --color-brand-200: #B6D0C0;
   --color-brand-500: #1E4D38;
-  --color-brand-600: #163B2A;
-  --color-brand-700: #102B1F;
-  --color-brand-800: #0B1F16;
+  --color-brand-600: #173E2D;
+  --color-brand-700: #123123;
+  --color-brand-800: #0D241A;
 
   --color-gold-100: #F6EFE0;
-  --color-gold-400: #D8B467;
   --color-gold-500: #B8913D;
   --color-gold-600: #99762D;
 
@@ -34,7 +33,7 @@
 @layer base {
   body {
     font-family: var(--font-sans);
-    background-color: #fbf9f4;
+    background-color: #faf9f6;
     color: #1c1917;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
