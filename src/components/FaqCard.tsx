@@ -15,17 +15,17 @@ const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'How many offers do I need to complete?',
     answer:
-      'You will need to complete between 3 and 5 sponsored partner offers to qualify for your promo code.',
+      'You will need to complete between 3 and 5 sponsored partner offers to qualify for your reward.',
   },
   {
-    question: 'When will I receive my promo code?',
+    question: 'When will I receive my reward?',
     answer:
-      'Once all required offers are verified as complete, your promo code will be delivered to you via email.',
+      'Once all required offers are verified as complete, your reward will be delivered to you via email.',
   },
 ];
 
 export function FaqCard() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   const toggleItem = (index: number) => {
     setOpenIndex((current) => (current === index ? null : index));
@@ -34,16 +34,16 @@ export function FaqCard() {
   return (
     <section
       aria-labelledby="faq-heading"
-      className="w-full rounded-3xl bg-white p-6 shadow-[0_14px_40px_-14px_rgba(30,77,56,0.12),0_4px_12px_-4px_rgba(28,25,23,0.05)] ring-1 ring-stone-200/90 sm:p-8"
+      className="w-full rounded-3xl bg-white p-6 shadow-[0_14px_40px_-14px_rgba(0,93,170,0.12),0_4px_12px_-4px_rgba(15,23,42,0.05)] ring-1 ring-[#CFE4F6] sm:p-8"
     >
       <h2
         id="faq-heading"
-        className="font-serif text-xl font-bold tracking-tight text-stone-900"
+        className="text-xl font-bold tracking-tight text-slate-900"
       >
         Common Questions
       </h2>
 
-      <div className="mt-3 divide-y divide-stone-100">
+      <div className="mt-3 divide-y divide-slate-100">
         {FAQ_ITEMS.map((item, index) => {
           const isOpen = openIndex === index;
           const panelId = `faq-panel-${index}`;
@@ -57,12 +57,12 @@ export function FaqCard() {
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => toggleItem(index)}
-                className="flex min-h-[48px] w-full items-center justify-between gap-4 rounded-lg py-3.5 text-left text-[15px] font-medium text-stone-800 transition-colors hover:text-brand-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-inset"
+                className="flex min-h-[48px] w-full items-center justify-between gap-4 rounded-lg py-3.5 text-left text-[15px] font-semibold text-slate-900 transition-colors hover:text-brand-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-inset"
               >
                 <span>{item.question}</span>
                 <ChevronDown
                   className={`h-5 w-5 shrink-0 transition-transform duration-300 ease-out ${
-                    isOpen ? 'rotate-180 text-brand-500' : 'text-stone-400'
+                    isOpen ? 'rotate-180 text-brand-500' : 'text-slate-400'
                   }`}
                   aria-hidden="true"
                 />
@@ -79,7 +79,7 @@ export function FaqCard() {
                 }`}
               >
                 <div className="overflow-hidden">
-                  <p className="pb-4 pr-2 text-sm leading-relaxed text-stone-600">
+                  <p className="pb-4 pr-2 text-sm leading-relaxed text-slate-500">
                     {item.answer}
                   </p>
                 </div>
